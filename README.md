@@ -99,13 +99,14 @@ Dashboard Preview: (https://github.com/farhanhussain1732-sys/Churn-Report/blob/m
 - Churn Rate by Online Backup
 - Churn Rate by Streaming TV
 - Customer Distribution by Device Protection
-Dashboard Preview: 
+Dashboard Preview: (https://github.com/farhanhussain1732-sys/Churn-Report/blob/main/Services.png)
 
 *Page 4 – Churn Reasons & Retention*
 - Churn by Category
 - Top 5 Churn Reasons
 - Average Tenure by Customer Status
 - Potential customer retention opportunities
+Dashboard Preview:
 
 # 📈 Key Business Insights
 
