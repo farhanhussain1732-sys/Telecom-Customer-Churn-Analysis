@@ -85,6 +85,7 @@ Developed a four-page interactive dashboard.
 - Churn Rate By contract
 - Churn Rate By Internet Type
 - Customer Status Distribution.
+Dashboard Preview: (https://github.com/farhanhussain1732-sys/Churn-Report/blob/main/Overview.png)
 
 *Page 2 – Customer Behaviour*
 - Churn Rate by Tenure Group
