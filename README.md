@@ -1,4 +1,3 @@
-# telecom-customer-churn-analysis
 # 📊 Telecom Customer Churn Analysis
 
 # 📌 Project Overview
