@@ -91,6 +91,7 @@ Dashboard Preview: (https://github.com/farhanhussain1732-sys/Churn-Report/blob/m
 - Churn Rate by Tenure Group
 - Churn Rate by Age Group
 - Churn Rate by Number of Referrals
+Dashboard Preview: (https://github.com/farhanhussain1732-sys/Churn-Report/blob/main/Customer%20Behaviour.png)
 
 *Page 3 – Service & Payment Analysis*
 - Churn Rate by Online Security
@@ -98,6 +99,7 @@ Dashboard Preview: (https://github.com/farhanhussain1732-sys/Churn-Report/blob/m
 - Churn Rate by Online Backup
 - Churn Rate by Streaming TV
 - Customer Distribution by Device Protection
+Dashboard Preview: 
 
 *Page 4 – Churn Reasons & Retention*
 - Churn by Category
