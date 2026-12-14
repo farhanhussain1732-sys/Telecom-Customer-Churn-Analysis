@@ -106,7 +106,7 @@ Dashboard Preview: (https://github.com/farhanhussain1732-sys/Churn-Report/blob/m
 - Top 5 Churn Reasons
 - Average Tenure by Customer Status
 - Potential customer retention opportunities
-Dashboard Preview:
+Dashboard Preview: (https://github.com/farhanhussain1732-sys/Churn-Report/blob/main/Churn%20Insight.png)
 
 # 📈 Key Business Insights
 
